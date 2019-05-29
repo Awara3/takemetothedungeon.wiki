@@ -1,6 +1,6 @@
 # Gilgamesh's Tavern
 
-| Name | CLASS | RACE | Alive? |
+| Name | CLASS | GROUP | Alive? |
 | ----- | ---- | ---- | ----|
 | Kanitama | -- | -- | YES |
 | Shinguji | -- | -- | YES |
